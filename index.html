@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amul Kool Café & Rose Experience — Pure Chilled 3D Experience</title>
+  <meta name="description" content="Experience the swirl of pure milk and rich roasted coffee with Amul Kool. An immersive 3D scroll animation journey celebrating India's favorite chilled beverage.">
+  <meta name="keywords" content="Amul, Kool, Cafe, Rose, Milk, Chilled Beverage, 3D Experience, India">
+  <meta name="author" content="Amul">
+  <meta name="theme-color" content="#894c5c">
+  
+  <!-- Open Graph / Social Media Meta Tags -->
+  <meta property="og:title" content="Amul Kool Café & Rose Experience">
+  <meta property="og:description" content="An immersive 3D scroll animation journey celebrating India's favorite chilled beverage.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://amul.com/kool-experience">
+  <meta property="og:image" content="https://lh3.googleusercontent.com/aida-public/AB6AXuDPvoeA0P_rmFay8mm1YHcWosVtn-zdIKhzeQ9bhey7qEsbSDF3eeW8KPCntddIaxyfp33lzGYflSDd31rsaKoqYgPZY-57wIua-ZtyTqEW7ASyNm4blbg2QIszRIVnKM-0X0fzjCYNzhwEJ1nperdO7xx86qaQUNx5mfeHtAbZBGXOpv509-PGylfdQugV8kXXPqoIEqGFx5m9-eYEXwZcUkpW08b3N_mMOuMvAzCFMHbCwBzHURlwuwQEEXxrhXpMBQ">
+  
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Amul Kool Café & Rose Experience">
+  <meta name="twitter:description" content="An immersive 3D scroll animation journey celebrating India's favorite chilled beverage.">
+  <meta name="twitter:image" content="https://lh3.googleusercontent.com/aida-public/AB6AXuDPvoeA0P_rmFay8mm1YHcWosVtn-zdIKhzeQ9bhey7qEsbSDF3eeW8KPCntddIaxyfp33lzGYflSDd31rsaKoqYgPZY-57wIua-ZtyTqEW7ASyNm4blbg2QIszRIVnKM-0X0fzjCYNzhwEJ1nperdO7xx86qaQUNx5mfeHtAbZBGXOpv509-PGylfdQugV8kXXPqoIEqGFx5m9-eYEXwZcUkpW08b3N_mMOuMvAzCFMHbCwBzHURlwuwQEEXxrhXpMBQ">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <!-- Tailwind CSS CDN & Custom Config -->
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "tertiary-fixed": "#fbdbde",
+            "on-surface-variant": "#524346",
+            "outline-variant": "#d6c1c5",
+            "secondary-fixed": "#ffdada",
+            "surface-container-high": "#ebe7e6",
+            "on-tertiary-fixed-variant": "#574144",
+            "inverse-on-surface": "#f4f0ef",
+            "surface-tint": "#894c5c",
+            "error-container": "#ffdad6",
+            "on-tertiary-container": "#5c4649",
+            "on-tertiary": "#ffffff",
+            "tertiary-container": "#d3b5b8",
+            "error": "#ba1a1a",
+            "on-secondary-container": "#680018",
+            "surface-variant": "#e5e2e1",
+            "on-tertiary-fixed": "#281719",
+            "on-secondary": "#ffffff",
+            "tertiary-fixed-dim": "#debfc2",
+            "secondary-fixed-dim": "#ffb3b5",
+            "secondary": "#af2b3e",
+            "tertiary": "#70585b",
+            "surface-bright": "#fcf8f7",
+            "inverse-surface": "#313030",
+            "on-primary-fixed": "#380a1a",
+            "surface-container-lowest": "#ffffff",
+            "surface-container-highest": "#e5e2e1",
+            "surface-container-low": "#f7f3f2",
+            "on-primary": "#ffffff",
+            "secondary-container": "#fd6673",
+            "on-secondary-fixed-variant": "#8e0f28",
+            "inverse-primary": "#ffb1c3",
+            "primary": "#894c5c",
+            "surface": "#fcf8f7",
+            "primary-fixed-dim": "#ffb1c3",
+            "on-primary-fixed-variant": "#6e3545",
+            "primary-container": "#f4a7b9",
+            "on-primary-container": "#733949",
+            "on-secondary-fixed": "#40000b",
+            "on-background": "#1c1b1b",
+            "on-error": "#ffffff",
+            "on-error-container": "#93000a",
+            "surface-container": "#f1edec",
+            "primary-fixed": "#ffd9e0",
+            "surface-dim": "#ddd9d8",
+            "background": "#fcf8f7",
+            "outline": "#847376",
+            "on-surface": "#1c1b1b"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "margin-mobile": "20px",
+            "gutter": "24px",
+            "unit": "8px",
+            "margin-desktop": "64px",
+            "container-max": "1280px"
+          },
+          "fontFamily": {
+            "headline-md": ["Playfair Display", "serif"],
+            "headline-lg": ["Playfair Display", "serif"],
+            "body-md": ["Plus Jakarta Sans", "sans-serif"],
+            "label-lg": ["Plus Jakarta Sans", "sans-serif"],
+            "label-sm": ["Plus Jakarta Sans", "sans-serif"],
+            "headline-lg-mobile": ["Playfair Display", "serif"],
+            "body-lg": ["Plus Jakarta Sans", "sans-serif"],
+            "display-lg": ["Playfair Display", "serif"]
+          },
+          "fontSize": {
+            "headline-md": ["28px", { "lineHeight": "34px", "fontWeight": "600" }],
+            "headline-lg": ["40px", { "lineHeight": "48px", "fontWeight": "700" }],
+            "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+            "label-sm": ["12px", { "lineHeight": "16px", "fontWeight": "500" }],
+            "headline-lg-mobile": ["32px", { "lineHeight": "38px", "fontWeight": "700" }],
+            "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+            "display-lg": ["64px", { "lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "700" }]
+          }
+        }
+      }
+    };
+  </script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation Header -->
+  <header class="fixed top-0 left-0 w-full z-50 flex items-center justify-between px-6 py-4 bg-surface-container-lowest/80 backdrop-blur-md border-b border-surface-container-low transition-all duration-300">
+    <div class="font-headline-lg text-primary text-2xl font-bold tracking-wide flex items-center gap-2">
+      <i class="fa-solid fa-glass-water text-secondary"></i> Amul <span class="text-secondary">KOOL</span>
+    </div>
+    <nav class="hidden md:flex gap-8">
+      <a href="#hero" class="text-on-surface hover:text-primary transition-colors font-label-lg uppercase tracking-wider text-sm">Home</a>
+      <a href="#hero" class="text-on-surface hover:text-primary transition-colors font-label-lg uppercase tracking-wider text-sm">Experience</a>
+      <a href="#flavors" class="text-on-surface hover:text-primary transition-colors font-label-lg uppercase tracking-wider text-sm">Flavors</a>
+      <a href="#products" class="text-on-surface hover:text-primary transition-colors font-label-lg uppercase tracking-wider text-sm">Products</a>
+      <a href="#about" class="text-on-surface hover:text-primary transition-colors font-label-lg uppercase tracking-wider text-sm">About</a>
+      <a href="#contact" class="text-on-surface hover:text-primary transition-colors font-label-lg uppercase tracking-wider text-sm">Contact Us</a>
+    </nav>
+    <a href="#products" class="bg-primary text-on-primary px-6 py-2 rounded-full font-label-lg hover:bg-secondary transition-colors shadow-lg shadow-primary/20">
+      Buy Now
+    </a>
+  </header>
+  <!-- Custom Fluid Cursor -->
+  <div class="custom-cursor" id="customCursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- Ambient Audio Equalizer Floating Button -->
+  <div class="audio-control-floating" id="audioToggleBtn" title="Toggle Chill Soundscape">
+    <div class="eq-bars">
+      <span class="bar bar-1"></span>
+      <span class="bar bar-2"></span>
+      <span class="bar bar-3"></span>
+      <span class="bar bar-4"></span>
+    </div>
+    <span class="audio-label" id="audioStatusText">Sound OFF</span>
+  </div>
+
+  <!-- Preloader Screen -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-content">
+      <div class="preloader-brand">
+        <span class="amul-tag">THE TASTE OF INDIA</span>
+        <h1 class="preloader-title">Amul <span>KOOL</span> Café</h1>
+      </div>
+      <div class="bottle-loader-visual">
+        <div class="liquid-cup">
+          <div class="liquid-fill" id="liquidFill"></div>
+        </div>
+      </div>
+      <div class="preloader-bar-wrap">
+        <div class="preloader-bar" id="preloaderBar"></div>
+      </div>
+      <div class="preloader-status">
+        <span id="loadText">Blending roasted coffee & pure milk...</span>
+        <span id="loadPercent">0%</span>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- 3D Scroll Canvas Section (Slow Animation) -->
+    <section class="scroll-canvas-section" id="hero">
+      <div class="canvas-sticky-container" id="canvasContainer">
+        <!-- Canvas for high-DPI rendering of 265 frames -->
+        <canvas id="animationCanvas"></canvas>
+
+        <!-- Ambient Liquid Gradient Glows -->
+        <div class="ambient-glow glow-top"></div>
+        <div class="ambient-glow glow-center"></div>
+        <div class="ambient-glow glow-bottom"></div>
+
+        <!-- Frame Scrubber & Player Controls Floating Toolbar -->
+        <div class="timeline-toolbar" id="timelineToolbar">
+          <button class="tool-btn" id="playPauseBtn" title="Auto Play Animation">
+            <i class="fa-solid fa-play" id="playIcon"></i>
+          </button>
+          <div class="scrubber-track">
+            <input type="range" min="1" max="265" value="1" id="frameRange" class="scrubber-slider">
+          </div>
+          <span class="frame-counter" id="frameCounter">001 / 265</span>
+          <button class="tool-btn" id="resetFrameBtn" title="Reset to Start">
+            <i class="fa-solid fa-rotate-left"></i>
+          </button>
+        </div>
+
+        <!-- Story Narrative Overlay Steps -->
+        <div class="story-overlay" id="storyOverlay">
+          
+          <!-- Phase 0: Hero Intro -->
+          <div class="story-card active" data-step="0" id="step-0">
+            <div class="badge-pill"><i class="fa-solid fa-snowflake"></i> Real Chilled Dairy Coffee</div>
+            <h1 class="hero-heading">Awaken Your Senses With Pure Milk Swirl.</h1>
+            <p class="hero-description">
+              Handcrafted with real creamy Amul milk and full-bodied roasted coffee. Scroll down slowly to experience the mesmerizing dance of flavor and chill.
+            </p>
+            <p class="hero-description font-semibold mt-4 text-primary-fixed">
+              The ultimate chilled beverage designed to refresh your body, awaken your mind, and uplift your mood instantly. Let the magic unfold!
+            </p>
+            
+            <!-- Intro Varieties & Bottles -->
+            <div class="flex items-center justify-center gap-8 mt-6 mb-8 py-4 px-6 bg-surface-container-low/50 rounded-2xl border border-surface-variant backdrop-blur-sm">
+              <div class="text-center group cursor-pointer">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDgpS9Bd750VEXCf0sx_6q0f4NQMjo2hABVqxUNnYEQQ7P5fFWucuiTKcRDep48damWsmrYsYCJtT8iM_CvMQxwUy6Xf1UJrFLNegiwlFykzLcLZdet9YGms9AjxtlycCPq0JGcDF3_W-4N8SCTTavbcyDQve6he_Y5vQvICKc6fIrOv2o906m2BsucYckAMZNuiQaVdEfOyXBQpKuwZXgqdSR0VNfwAR-NTyvbG9gGMyF-hfmQ41MjsTFPtPDShaNjRw" alt="Rose" class="w-12 h-auto drop-shadow-xl mx-auto -rotate-12 group-hover:rotate-0 transition-all duration-300 group-hover:scale-110" />
+                <span class="text-[10px] font-bold text-secondary uppercase mt-2 block tracking-widest">Rose</span>
+              </div>
+              <div class="text-center group cursor-pointer">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDgpS9Bd750VEXCf0sx_6q0f4NQMjo2hABVqxUNnYEQQ7P5fFWucuiTKcRDep48damWsmrYsYCJtT8iM_CvMQxwUy6Xf1UJrFLNegiwlFykzLcLZdet9YGms9AjxtlycCPq0JGcDF3_W-4N8SCTTavbcyDQve6he_Y5vQvICKc6fIrOv2o906m2BsucYckAMZNuiQaVdEfOyXBQpKuwZXgqdSR0VNfwAR-NTyvbG9gGMyF-hfmQ41MjsTFPtPDShaNjRw" alt="Café" class="w-12 h-auto drop-shadow-xl mx-auto rotate-12 group-hover:rotate-0 transition-all duration-300 group-hover:scale-110 hue-rotate-180 brightness-75" />
+                <span class="text-[10px] font-bold text-primary uppercase mt-2 block tracking-widest">Café</span>
+              </div>
+              <div class="text-center group cursor-pointer">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDgpS9Bd750VEXCf0sx_6q0f4NQMjo2hABVqxUNnYEQQ7P5fFWucuiTKcRDep48damWsmrYsYCJtT8iM_CvMQxwUy6Xf1UJrFLNegiwlFykzLcLZdet9YGms9AjxtlycCPq0JGcDF3_W-4N8SCTTavbcyDQve6he_Y5vQvICKc6fIrOv2o906m2BsucYckAMZNuiQaVdEfOyXBQpKuwZXgqdSR0VNfwAR-NTyvbG9gGMyF-hfmQ41MjsTFPtPDShaNjRw" alt="Kesar" class="w-12 h-auto drop-shadow-xl mx-auto group-hover:-translate-y-2 transition-all duration-300 group-hover:scale-110 sepia saturate-200 hue-rotate-[20deg]" />
+                <span class="text-[10px] font-bold text-yellow-600 uppercase mt-2 block tracking-widest">Kesar</span>
+              </div>
+            </div>
+
+            <div class="hero-cta-group">
+              <button class="btn btn-primary btn-large" id="startJourneyBtn">
+                <span>Start Journey</span>
+                <i class="fa-solid fa-arrow-down"></i>
+              </button>
+              <button class="btn btn-glass btn-large" id="quickTasteBtn">
+                <i class="fa-solid fa-play"></i> Watch 3D Splash
+              </button>
+            </div>
+            <div class="scroll-indicator">
+              <div class="mouse-icon">
+                <div class="wheel"></div>
+              </div>
+              <span>Scroll down slowly to unlock the swirl</span>
+            </div>
+          </div>
+
+          <!-- Phase 1: Pure Milk Vortex (Frames 35-110) -->
+          <div class="story-card" data-step="1" id="step-1">
+            <div class="step-num">STAGE 01</div>
+            <h2 class="step-title">The Velvet Vortex of Pure Milk</h2>
+            <p class="step-desc">
+              100% wholesome dairy milk churned into smooth ribbons at a crisp 4°C. Liquid silk forming the foundation of India's favorite chill.
+            </p>
+            <div class="step-stats">
+              <div class="stat-pill">
+                <span class="stat-value">100%</span>
+                <span class="stat-name">Pure Cow's Milk</span>
+              </div>
+              <div class="stat-pill">
+                <span class="stat-value">4°C</span>
+                <span class="stat-name">Peak Chill</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Phase 2: Roasted Coffee Collision (Frames 110-190) -->
+          <div class="story-card" data-step="2" id="step-2">
+            <div class="step-num">STAGE 02</div>
+            <h2 class="step-title">Dark Roast Meets Liquid Gold</h2>
+            <p class="step-desc">
+              Finely brewed Arabica & Robusta coffee extracts collide with creamy swirls, unlocking an aromatic mocha bouquet that sparks instant focus.
+            </p>
+            <div class="step-stats">
+              <div class="stat-pill">
+                <span class="stat-value">Roasted</span>
+                <span class="stat-name">Coffee Beans</span>
+              </div>
+              <div class="stat-pill">
+                <span class="stat-value">Zero</span>
+                <span class="stat-name">Chemical Colors</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Phase 3: The Crown & Iconic Bottle (Frames 190-265) -->
+          <div class="story-card" data-step="3" id="step-3">
+            <div class="step-num">STAGE 03</div>
+            <h2 class="step-title">The Iconic Amul Kool Café Bottle</h2>
+            <p class="step-desc">
+              Crowned in a majestic splash of milk. 200g of pure, energizing, ice-cold indulgence ready to refresh you anytime, anywhere.
+            </p>
+            <div class="step-stats">
+              <div class="stat-pill">
+                <span class="stat-value">200g</span>
+                <span class="stat-name">Pack Size</span>
+              </div>
+              <div class="stat-pill">
+                <span class="stat-value">₹25</span>
+                <span class="stat-name">Pure Value</span>
+              </div>
+            </div>
+            <div class="hero-cta-group" style="margin-top: 1.5rem;">
+              <button class="btn btn-primary" id="replayExperienceBtn">
+                <i class="fa-solid fa-rotate-left"></i> Replay Experience
+              </button>
+              <button class="btn btn-glass" id="endAutoRotateBtn">
+                <i class="fa-solid fa-play"></i> 360° Auto Spin
+              </button>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Vertical Scroll Progress Bar -->
+        <div class="scroll-progress-wrapper">
+          <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+          <div class="scroll-progress-node" style="top: 0%;"></div>
+          <div class="scroll-progress-node" style="top: 33%;"></div>
+          <div class="scroll-progress-node" style="top: 66%;"></div>
+          <div class="scroll-progress-node" style="top: 100%;"></div>
+        </div>
+
+      </div>
+    </section>
+
+
+
+    <!-- 3 & 4. Interactive Ingredients & Why You'll Love It (Bento Grid) -->
+    <section class="relative py-24 bg-surface-container-low text-on-background overflow-hidden" id="flavors">
+      <!-- Decorative blobs -->
+      <div class="absolute top-0 right-0 w-96 h-96 bg-primary-fixed rounded-full blur-3xl opacity-40 -translate-y-1/2 translate-x-1/3 pointer-events-none"></div>
+      <div class="absolute bottom-0 left-0 w-96 h-96 bg-secondary-fixed rounded-full blur-3xl opacity-40 translate-y-1/2 -translate-x-1/3 pointer-events-none"></div>
+      <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop relative z-10">
+        <div class="text-center mb-16 fade-in-up">
+          <h2 class="font-headline-lg text-headline-lg text-on-surface mb-4">What's Inside</h2>
+          <p class="font-body-lg text-body-lg text-on-surface-variant">The anatomy of the perfect chilled treat.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 auto-rows-[250px]">
+          <!-- Bento Item 1 -->
+          <div class="glass-card rounded-[2rem] p-8 flex flex-col justify-end relative overflow-hidden group col-span-1 md:col-span-2 fade-in-up">
+            <div class="absolute inset-0 bg-gradient-to-br from-transparent to-primary/5 z-0"></div>
+            <div class="relative z-10">
+              <div class="w-12 h-12 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center mb-4">
+                <span class="material-symbols-outlined">water_drop</span>
+              </div>
+              <h3 class="font-headline-md text-headline-md text-on-surface mb-2">Creamy Milk</h3>
+              <p class="font-body-md text-body-md text-on-surface-variant">Rich, indulgent Amul milk forms the velvety base of every bottle.</p>
+            </div>
+            <div class="absolute -right-10 -bottom-10 w-48 h-48 bg-white/20 rounded-full blur-xl group-hover:scale-150 transition-transform duration-700 pointer-events-none"></div>
+          </div>
+          <!-- Bento Item 2 -->
+          <div class="glass-card rounded-[2rem] p-8 flex flex-col justify-end relative overflow-hidden group fade-in-up" style="transition-delay: 0.1s;">
+            <div class="relative z-10">
+              <div class="w-12 h-12 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center mb-4">
+                <span class="material-symbols-outlined">local_florist</span>
+              </div>
+              <h3 class="font-headline-md text-headline-md text-on-surface mb-2">Rosy</h3>
+              <p class="font-body-md text-body-md text-on-surface-variant">Infused with natural rose essence.</p>
+            </div>
+          </div>
+          <!-- Bento Item 3 -->
+          <div class="glass-card rounded-[2rem] p-8 flex flex-col justify-end relative overflow-hidden group fade-in-up" style="transition-delay: 0.2s;">
+            <div class="relative z-10">
+              <div class="w-12 h-12 rounded-full bg-tertiary-container text-on-tertiary-container flex items-center justify-center mb-4">
+                <span class="material-symbols-outlined">ac_unit</span>
+              </div>
+              <h3 class="font-headline-md text-headline-md text-on-surface mb-2">Refreshing</h3>
+              <p class="font-body-md text-body-md text-on-surface-variant">Best served ice cold.</p>
+            </div>
+          </div>
+          <!-- Bento Item 4 -->
+          <div class="glass-card rounded-[2rem] p-0 flex flex-col justify-center items-center relative overflow-hidden group col-span-1 md:col-span-2 fade-in-up" style="transition-delay: 0.3s;">
+            <img alt="Close up detail shot of pink rose milk splashing beautifully inside a chilled glass. High speed photography, clear droplets, vibrant pink hue, refreshing and appetizing, light background." class="absolute inset-0 w-full h-full object-cover opacity-80 group-hover:scale-110 transition-transform duration-1000 mix-blend-multiply" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPaEUSXOB7DcmcMLbCwsqa0ilD4ceETUZGY6XtCoVLwku2fxYpJ0eJR8jwcL4U9XBNi09VTnc69v6SV0M37y7OjVymeKSto0uW65ijLnH0NKX_yvpe2Urc2-Sto5F4PtodUoXXuEyhLtO6dul8C8CcKblZQitmEL2zNJNVM4_JQ37pMqXWcn5bXj3_AavudvPWxLCJK_ViHc3GWasdaOa_KNNVbg_ZxRtha89iMnPhpXFhvjLaC8p49_Q7YsZq7XzWkQ"/>
+            <div class="absolute inset-0 bg-gradient-to-t from-surface/90 to-transparent z-10"></div>
+            <div class="relative z-20 text-center p-8 mt-auto w-full">
+              <h3 class="font-headline-md text-headline-md text-on-surface mb-2">The Perfect Blend</h3>
+              <p class="font-body-md text-body-md text-on-surface-variant max-w-md mx-auto">Where tradition meets modern refreshment.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interstitial Quote/Text Section -->
+    <section class="py-20 bg-surface-container-highest text-center text-on-background relative">
+      <div class="max-w-4xl mx-auto px-margin-mobile md:px-margin-desktop fade-in-up">
+        <h3 class="font-headline-lg text-primary text-3xl md:text-4xl mb-6 italic tracking-wide">"The perfect companion for every moment."</h3>
+        <p class="font-body-lg text-on-surface-variant leading-relaxed">
+          Whether you're starting your morning, taking a midday break, or enjoying a late-night treat, Amul Kool brings you the refreshing lift you need with uncompromising quality and authentic taste.
+        </p>
+      </div>
+    </section>
+
+    <!-- 6. Product Showcase (3D-style gallery) -->
+    <section class="py-24 bg-surface text-on-background relative" id="experience">
+      <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+        <div class="text-center mb-16 fade-in-up">
+          <h2 class="font-headline-lg text-headline-lg text-on-surface mb-4">The Centerpiece</h2>
+          <p class="font-body-lg text-body-lg text-on-surface-variant">Designed to stand out. Crafted to delight.</p>
+        </div>
+        <div class="relative w-full h-[600px] rounded-[3rem] bg-gradient-to-br from-primary-fixed to-secondary-fixed overflow-hidden flex items-center justify-center shadow-2xl shadow-primary/20 fade-in-up group">
+          <!-- Subtle animated background pattern -->
+          <div class="absolute inset-0 opacity-10 pointer-events-none" style="background-image: radial-gradient(#894c5c 1px, transparent 1px); background-size: 24px 24px;"></div>
+          
+          <div class="relative w-full h-full flex items-center justify-center">
+            <img alt="Detailed 3D render style shot of Amul Kool Rose Milk bottle, high resolution, dramatic studio lighting highlighting the condensation on the bottle, vibrant pink liquid inside." class="relative z-10 h-[120%] object-cover object-center transform -rotate-12 group-hover:rotate-0 group-hover:scale-105 transition-all duration-1000 ease-out drop-shadow-[0_20px_50px_rgba(137,76,92,0.5)]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDgpS9Bd750VEXCf0sx_6q0f4NQMjo2hABVqxUNnYEQQ7P5fFWucuiTKcRDep48damWsmrYsYCJtT8iM_CvMQxwUy6Xf1UJrFLNegiwlFykzLcLZdet9YGms9AjxtlycCPq0JGcDF3_W-4N8SCTTavbcyDQve6he_Y5vQvICKc6fIrOv2o906m2BsucYckAMZNuiQaVdEfOyXBQpKuwZXgqdSR0VNfwAR-NTyvbG9gGMyF-hfmQ41MjsTFPtPDShaNjRw"/>
+            
+            <!-- Floating Feature Points -->
+            <div class="absolute top-[20%] left-[20%] md:left-[30%] z-20 opacity-0 group-hover:opacity-100 transition-opacity duration-700 delay-100 -translate-y-4 group-hover:translate-y-0">
+              <div class="bg-surface/90 backdrop-blur px-4 py-2 rounded-full shadow-lg border border-white/20 text-sm font-bold text-primary flex items-center gap-2">
+                <i class="fa-solid fa-lock text-xs"></i> Freshness Seal
+              </div>
+            </div>
+            
+            <div class="absolute top-[50%] right-[15%] md:right-[25%] z-20 opacity-0 group-hover:opacity-100 transition-opacity duration-700 delay-300 translate-x-4 group-hover:translate-x-0">
+              <div class="bg-surface/90 backdrop-blur px-4 py-2 rounded-full shadow-lg border border-white/20 text-sm font-bold text-secondary flex items-center gap-2">
+                <i class="fa-solid fa-droplet text-xs"></i> 4°C Ice Cold
+              </div>
+            </div>
+
+            <div class="absolute bottom-[15%] left-[15%] md:left-[25%] z-20 opacity-0 group-hover:opacity-100 transition-opacity duration-700 delay-500 translate-y-4 group-hover:translate-y-0">
+              <div class="bg-surface/90 backdrop-blur px-4 py-2 rounded-full shadow-lg border border-white/20 text-sm font-bold text-on-surface flex items-center gap-2">
+                <i class="fa-solid fa-leaf text-xs text-green-600"></i> Pure Ingredients
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="py-24 bg-surface-container-low text-on-background relative" id="products">
+      <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+        <div class="text-center mb-16 fade-in-up">
+          <h2 class="font-headline-lg text-headline-lg text-on-surface mb-4">Our Products</h2>
+          <p class="font-body-lg text-body-lg text-on-surface-variant">Explore the full range of Amul Kool.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div class="bg-surface-container-lowest rounded-3xl p-8 shadow-sm border border-surface-container-low text-center flex flex-col items-center hover:-translate-y-2 transition-transform duration-300">
+            <h3 class="font-headline-md text-headline-md text-primary mb-2">Amul Kool Café</h3>
+            <p class="font-body-md text-on-surface-variant mb-6">Real roasted coffee and pure milk.</p>
+            <button class="btn btn-primary w-full">Order Now</button>
+          </div>
+          <div class="bg-surface-container-lowest rounded-3xl p-8 shadow-sm border border-surface-container-low text-center flex flex-col items-center hover:-translate-y-2 transition-transform duration-300">
+            <h3 class="font-headline-md text-headline-md text-secondary mb-2">Amul Kool Rose</h3>
+            <p class="font-body-md text-on-surface-variant mb-6">Sweet, floral, and deeply refreshing.</p>
+            <button class="btn btn-primary w-full" style="background: linear-gradient(135deg, #ffb1c3, #af2b3e);">Order Now</button>
+          </div>
+          <div class="bg-surface-container-lowest rounded-3xl p-8 shadow-sm border border-surface-container-low text-center flex flex-col items-center hover:-translate-y-2 transition-transform duration-300">
+            <h3 class="font-headline-md text-headline-md text-yellow-600 mb-2">Amul Kool Kesar</h3>
+            <p class="font-body-md text-on-surface-variant mb-6">Rich saffron infused with milk.</p>
+            <button class="btn btn-primary w-full" style="background: linear-gradient(135deg, #fcd34d, #d97706);">Order Now</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="py-24 bg-surface text-on-background relative" id="about">
+      <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+          <div class="fade-in-up">
+            <h2 class="font-headline-lg text-headline-lg text-on-surface mb-6">About Amul Kool</h2>
+            <p class="font-body-md text-body-md text-on-surface-variant mb-6 leading-relaxed">
+              As part of the iconic Amul family, Amul Kool was born out of a desire to bring traditional Indian refreshment into the modern age. We believe in 100% pure ingredients, zero compromises, and the joy of sharing a chilled drink.
+            </p>
+            <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              Every bottle is a testament to our commitment to quality, ensuring that the Taste of India is always within reach, no matter where you are.
+            </p>
+          </div>
+          <div class="relative rounded-[2rem] overflow-hidden group fade-in-up flex items-center justify-center p-12 bg-primary/5 border border-primary/10">
+            <div class="font-display-lg text-[120px] text-primary/20 font-bold tracking-tighter absolute">EST. 2001</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Us Section -->
+    <section class="py-24 bg-surface-container-highest text-on-background relative" id="contact">
+      <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop text-center">
+        <h2 class="font-headline-lg text-headline-lg text-on-surface mb-6">Get in Touch</h2>
+        <p class="font-body-md text-body-md text-on-surface-variant mb-12 max-w-xl mx-auto">
+          Have a question about our products or want to partner with us? Drop us a line and we'll get back to you as soon as possible.
+        </p>
+        <div class="max-w-md mx-auto">
+          <form class="flex flex-col gap-4 text-left">
+            <div>
+              <label class="block font-label-sm text-on-surface-variant mb-2">Name</label>
+              <input type="text" class="w-full rounded-xl border-outline-variant bg-surface-container-lowest px-4 py-3 focus:border-primary focus:ring-primary outline-none" placeholder="Your Name">
+            </div>
+            <div>
+              <label class="block font-label-sm text-on-surface-variant mb-2">Email</label>
+              <input type="email" class="w-full rounded-xl border-outline-variant bg-surface-container-lowest px-4 py-3 focus:border-primary focus:ring-primary outline-none" placeholder="your@email.com">
+            </div>
+            <div>
+              <label class="block font-label-sm text-on-surface-variant mb-2">Message</label>
+              <textarea class="w-full rounded-xl border-outline-variant bg-surface-container-lowest px-4 py-3 focus:border-primary focus:ring-primary outline-none" rows="4" placeholder="How can we help?"></textarea>
+            </div>
+            <button type="button" class="btn btn-primary w-full mt-2">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-surface-container-lowest text-on-background py-12 flex flex-col md:flex-row justify-between items-center px-margin-mobile md:px-margin-desktop gap-gutter w-full mt-auto border-t border-surface-container-low">
+    <div class="font-headline-lg text-headline-lg text-primary font-bold">
+      Amul
+    </div>
+    <div class="flex flex-wrap justify-center gap-6 md:gap-8">
+      <a class="text-on-surface-variant/80 hover:text-secondary transition-colors font-label-sm text-label-sm" href="#heritage">Heritage</a>
+      <a class="text-on-surface-variant/80 hover:text-secondary transition-colors font-label-sm text-label-sm" href="#flavors">Flavors</a>
+      <a class="text-on-surface-variant/80 hover:text-secondary transition-colors font-label-sm text-label-sm" href="#experience">Experience</a>
+      <a class="text-on-surface-variant/80 hover:text-secondary transition-colors font-label-sm text-label-sm" href="#">Contact Us</a>
+    </div>
+    <div class="text-on-surface-variant/60 font-body-md text-label-sm text-center md:text-right">
+      © 2024 Amul. The Taste of India. All rights reserved.
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div class="toast-notification" id="toast">
+    <i class="fa-solid fa-circle-check"></i>
+    <span id="toastMsg">Amul Kool Café Experience</span>
+  </div>
+
+  <!-- Main JavaScript Logic -->
+  <script src="app.js"></script>
+</body>
+</html>
